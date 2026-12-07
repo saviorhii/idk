@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Pins the video behind everything on the screen */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Places Trevin's menu in the open blue water on the right */
+.p3r-menu {
+  position: fixed;
+  right: 12%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.p3r-menu ul {
+  list-style: none;
+}
+
+.p3r-menu li {
+  margin: 14px 0;
+}
+
+.p3r-menu a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 2px;
+  padding: 6px 24px;
+  transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+/* Persona 3 Reload cyan/white slanted hover slash */
+.p3r-menu a:hover {
+  background-color: #38e8ff;
+  color: #03193b;
+  transform: skewX(-14deg) translateX(-12px);
+}
